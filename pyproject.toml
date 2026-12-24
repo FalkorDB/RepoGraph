@@ -42,7 +42,7 @@ Documentation = "https://github.com/FalkorDB/RepoGraph#readme"
 dev = [
     "pytest>=7.0.0,<10.0.0",
     "pytest-cov>=4.0.0,<8.0.0",
-    "pytest-mock>=3.10.0,<4.0.0",
+    "pytest-mock>=3.17.0,<4.0.0",
     "ruff>=0.17.7,<1.0.0",
 ]
 
